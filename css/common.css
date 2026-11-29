@@ -1,0 +1,45 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #434455;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  background-color: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  font-family: 'Roboto', sans-serif;
+  font-style: normal;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button {
+  font-family: 'Roboto', sans-serif;
+  font-style: normal;
+  border: none;
+  cursor: pointer;
+}

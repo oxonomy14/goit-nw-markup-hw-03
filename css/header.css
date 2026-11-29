@@ -1,0 +1,51 @@
+.header {
+}
+
+.header-logo {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2e2f42;
+}
+
+.header-logo span {
+  color: #4d5ae5;
+}
+
+.header-nav {
+}
+
+.header-nav-list {
+}
+
+.header-nav-item a {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+}
+
+.header-nav-item a:hover,
+.header-nav-item a:focus {
+  color: #404bbf;
+}
+
+.header-contacts-list {
+}
+
+.header-contacts-item a {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+}
+
+.header-contacts-item a:hover,
+.header-contacts-item a:focus {
+  color: #404bbf;
+}
