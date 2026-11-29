@@ -1,4 +1,11 @@
 .header {
+  border-bottom: 1px solid #e7e9fc;
+  padding: 24px 0px;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
 }
 
 .header-logo {
@@ -17,8 +24,9 @@
 
 .header-nav {
 }
-
 .header-nav-list {
+  display: flex;
+  gap: 40px;
 }
 
 .header-nav-item a {
@@ -35,6 +43,8 @@
 }
 
 .header-contacts-list {
+  display: flex;
+  gap: 40px;
 }
 
 .header-contacts-item a {

@@ -2,6 +2,13 @@
   background-color: #2e2f42;
 }
 
+.hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 331px;
+  align-items: center;
+}
+
 .hero-title {
   font-weight: 700;
   font-size: 56px;
@@ -9,6 +16,7 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #fff;
+  margin-bottom: 48px;
 }
 
 .hero-button {
@@ -18,6 +26,14 @@
   line-height: 1.5;
   letter-spacing: 0.04em;
   color: #fff;
+  padding: 16px 32px;
+  border-radius: 4px;
+
+  width: 169px;
+  height: 56px;
+  max-width: 169px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
 }
 
 .hero-button:hover,

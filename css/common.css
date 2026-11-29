@@ -43,3 +43,30 @@ button {
   border: none;
   cursor: pointer;
 }
+
+.img {
+  display: block;
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
+}
+
+.container {
+  width: 1158px;
+  margin: 0 auto;
+}
+
+section {
+  padding: 120px 0px;
+}
