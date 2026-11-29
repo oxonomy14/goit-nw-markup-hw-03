@@ -10,8 +10,17 @@ body {
   flex-direction: column;
 }
 
+.container {
+  max-width: 1158px;
+  margin: 0 auto;
+}
+
 main {
   flex-grow: 1;
+}
+
+section {
+  padding: 120px 0px;
 }
 
 h1,
@@ -66,13 +75,4 @@ button {
   clip: rect(0 0 0 0);
   clip-path: inset(100%);
   margin: -1px;
-}
-
-.container {
-  width: 1158px;
-  margin: 0 auto;
-}
-
-section {
-  padding: 120px 0px;
 }
