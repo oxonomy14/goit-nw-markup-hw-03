@@ -1,11 +1,9 @@
 .header {
   border-bottom: 1px solid #e7e9fc;
-  padding: 24px 0px;
 }
 
 .header-wrapper {
   display: flex;
-  justify-content: space-between;
 }
 
 .header-logo {
@@ -16,6 +14,10 @@
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #2e2f42;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: block;
+  margin-right: 76px;
 }
 
 .header-logo span {
@@ -35,11 +37,18 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #2e2f42;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: block;
 }
 
 .header-nav-item a:hover,
 .header-nav-item a:focus {
   color: #404bbf;
+}
+
+address {
+  margin-left: auto;
 }
 
 .header-contacts-list {
@@ -53,6 +62,9 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: block;
 }
 
 .header-contacts-item a:hover,

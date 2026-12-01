@@ -1,5 +1,6 @@
 .team {
   background-color: #f4f4fd;
+  padding: 120px 0px;
 }
 
 .team-item {
@@ -23,7 +24,7 @@
 
 .team-item {
   background-color: #fff;
-  width: calc((100%-72px) / 4);
+  width: calc((100% - 72px) / 4);
   border-radius: 0 0 4px 4px;
 
   box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
@@ -31,7 +32,7 @@
 }
 
 .team-item-description {
-  padding: 32px 0;
+  padding: 32px 16px;
 }
 
 .team-title {

@@ -13,6 +13,7 @@ body {
 .container {
   max-width: 1158px;
   margin: 0 auto;
+  padding: 0px 15px;
 }
 
 main {
@@ -46,20 +47,22 @@ ol {
 }
 
 a {
-  font-family: 'Roboto', sans-serif;
+  font-family: inherit;
   font-style: normal;
   text-decoration: none;
   cursor: pointer;
+  color: currentColor;
 }
 
 button {
-  font-family: 'Roboto', sans-serif;
+  font-family: inherit;
   font-style: normal;
   border: none;
   cursor: pointer;
+  color: currentColor;
 }
 
-.img {
+img {
   display: block;
   max-width: 100%;
 }
